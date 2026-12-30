@@ -476,3 +476,8 @@ body.has-scta footer .wrap{padding-bottom:calc(30px + 80px + env(safe-area-inset
 
 /* Nov 25 review: header is not sticky, so it scrolls away. Preview banner stays. Bottom bar appears after the hero. */
 
+
+/* Homepage team only: three cards in one row on desktop. */
+@media (min-width:1061px){
+  #team .team-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
